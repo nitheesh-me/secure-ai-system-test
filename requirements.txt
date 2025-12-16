@@ -30,7 +30,7 @@ exceptiongroup==1.2.2
 face==24.0.0
 fastapi==0.118.0
 ffmpy==0.6.1
-filelock==3.19.1
+filelock==3.20.1
 fonttools==4.60.1
 foolbox==3.3.4
 fsspec==2025.9.0
