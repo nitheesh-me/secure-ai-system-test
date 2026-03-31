@@ -104,7 +104,7 @@ pip-api==0.0.34
 pip-requirements-parser==32.0.1
 pip_audit==2.9.0
 platformdirs==4.4.0
-protobuf==6.32.1
+protobuf==6.33.5
 psutil==7.1.0
 py-serializable==2.1.0
 pycparser==2.23
